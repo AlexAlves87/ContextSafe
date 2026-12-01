@@ -1,3 +1,7 @@
+<p align="center">
+  <img src=".github/assets/logo.png" alt="ContextSafe" width="480" />
+</p>
+
 # ContextSafe
 
 **100% local document anonymization for sensitive legal and personal documents.**
